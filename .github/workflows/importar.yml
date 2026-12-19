@@ -1,0 +1,28 @@
+name: Importar projeto Assimilação Bot
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extrair projeto
+        run: |
+          unzip -o assimilacao-bot.zip -d /tmp/projeto
+          cp -a /tmp/projeto/assimilacao-bot/. .
+          rm assimilacao-bot.zip
+
+      - name: Salvar arquivos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Adicionar projeto Assimilação Bot" || exit 0
+          git push
