@@ -1,0 +1,461 @@
+{
+ "caracteristicas": [
+  {
+   "nome": "Agricultor",
+   "pontos": 1,
+   "requisitos": "Geografia 1+",
+   "texto": "Em todas as Jogadas do(a) Infectado(a) oriundas de questões agrárias ou biológicas acerca da vida vegetal comumente cultivadas pelo ser humano, como identificação de grãos, frutos, vegetais, mudas ou pragas agrícolas, o(a) Infectado(a) ganha um {A} adicional.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Cavaleiro",
+   "pontos": 1,
+   "requisitos": "",
+   "texto": "Todos os testes para conduzir animais de montaria podem transformar uma {B} em {A} em seu resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Estágio Avançado",
+   "pontos": 1,
+   "requisitos": "",
+   "texto": "Esta Característica só pode ser selecionada na criação da Ficha inicial do(a) Infectado(a). Aumenta em 1 o {E} Nível de Assimilação inicial, reduzindo consequentemente em 1 o {D} Nível de Determinação. O(a) Assimilador(a) deve aprovar o uso desta Característica e, se o fizer, conduzir a rolagem de dados e a escolha de Assimilações adicionais (ver “Evoluindo e Assimilando” – pag. 124).",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": "Ícones dos 'Níveis' (círculo com A e círculo com D) normalizados como {E} e {D} conforme convenção da tarefa. Sem requisito impresso."
+  },
+  {
+   "nome": "Investigador da Assimilação",
+   "pontos": 1,
+   "requisitos": "Biologia 1+",
+   "texto": "Em todo teste relacionado ao entendimento sobre o funcionamento da Assimilação, o(a) Infectado(a) pode transformar uma {B} em um {A}.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Pegada Forte",
+   "pontos": 1,
+   "requisitos": "Potência 2+",
+   "texto": "Todos os testes do(a) Infectado(a) envolvendo firmeza para se segurar em algo ou não deixar que uma pessoa ou objeto escape das suas mãos permitem transformar uma {B} em um {A} em seu resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Piloto",
+   "pontos": 1,
+   "requisitos": "",
+   "texto": "Todos os testes para condução de veículos permitem transformar uma {B} em um {A} em seu resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Punhos de Ferro",
+   "pontos": 1,
+   "requisitos": "Potência 2+ e Resolução 2+",
+   "texto": "Quando usar um {d}Ponto de Determinação para manter um dado adicional realizando ações relacionadas a combate desarmado, o(a) Infectado(a) adicionalmente pode transformar uma {B} em um {A}.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": "Não tem custo próprio: depende de Ponto de Determinação gasto para manter dado adicional (mecânica de outra seção)."
+  },
+  {
+   "nome": "Saque Rápido",
+   "pontos": 1,
+   "requisitos": "Reação 2+",
+   "texto": "O(a) Infectado(a) não gasta {B} para sacar ou guardar um Equipamento, mesmo quando em Conflito.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Sono Leve",
+   "pontos": 1,
+   "requisitos": "",
+   "texto": "Esta característica permite ao(à) Infectado(a) fazer um teste de Percepção para não ser surpreendido(a) quando está dormindo.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Trato com Animais",
+   "pontos": 1,
+   "requisitos": "Influência 2+",
+   "texto": "Sempre que o(a) Infectado(a) fizer alguma jogada para influenciar amistosamente o comportamento de um ou mais animais pode transformar uma {B} em um {A} em seu resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Viajado",
+   "pontos": 1,
+   "requisitos": "",
+   "texto": "Todas as jogadas do(a) Infectado(a) que envolvem o contato com outras culturas e outros povos permitem anular uma {C} no resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 84,
+   "duvida": ""
+  },
+  {
+   "nome": "Antecedente Marcante",
+   "pontos": 2,
+   "requisitos": "",
+   "texto": "Quando o(a) Infectado(a) ativar o seu Evento Marcante adicione um {d10} na rolagem, sem alterar a quantidade de dados mantidos.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Aparência Inofensiva",
+   "pontos": 2,
+   "requisitos": "Influência 2+",
+   "texto": "Em seu teste em Conflito, o(a) Infectado(a) pode gastar {B} ou {A} para aumentar o custo das ativações de Ameaças do(a) Assimilador(a) que o(a) tenham como alvo durante o próximo turno. Cada {B} e {A} usados, aumentam em uma {B} e uma {C} os custos das Ativações respectivamente.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Artes Marciais",
+   "pontos": 2,
+   "requisitos": "Atletismo 2+ e Reação 2+",
+   "texto": "Todo teste do(a) Infectado(a) que envolva diretamente práticas de artes marciais (seja aplicando golpes ou se defendendo deles) permite remover uma {C} no resultado das jogadas do(a) Infectado(a).",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Atenção Redobrada",
+   "pontos": 2,
+   "requisitos": "Percepção 2+",
+   "texto": "Sempre que um(a) Infectado(a) precisa reagir a um perigo súbito, como uma pedra caindo sobre si, uma armadilha, um ataque surpresa ou outro tipo de emboscada, pode transformar um número de {B} em {A} equivalente até o seu valor em Reação.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Atirador Astuto",
+   "pontos": 2,
+   "requisitos": "Furtividade 2+",
+   "texto": "Em ações que testem sua pontaria para fazer um ataque, desde que esteja protegido(a) por uma cobertura onde consiga se esconder, o(a) Infectado(a) pode transformar uma {B} em um {A}.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Batedor",
+   "pontos": 2,
+   "requisitos": "Geografia 2+",
+   "texto": "O(a) Infectado(a) é capaz de explorar a Região na metade do tempo e consegue encontrar um marco geográfico arbitrado pelo(a) Assimilador(a) caso tenha êxito em teste de Geografia ou Sobrevivência.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Disciplinado",
+   "pontos": 2,
+   "requisitos": "",
+   "texto": "Desde que não seja atacado(a) ou perturbado(a) por um elemento externo em uma ação fora de Conflito, pode ignorar uma {C} no resultado do teste contanto que a faça com calma e leve o dobro do tempo para realizá-lo.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Dissimulado",
+   "pontos": 2,
+   "requisitos": "Influência 2+ e Expressão ou Furtividade 1+",
+   "texto": "O(a) Infectado(a) tem facilidade para se passar por um(a) residente de um outro Refúgio, desde que tenha acesso ao vestuário local, se obtiver êxito em um teste de Influência e Expressão ou Influência e Furtividade, a depender da situação. Quanto menor o Refúgio infiltrado, mais sucessos serão necessários no teste.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": "Requisito impresso como 'Requisitos: Influência 2+ e Expressão ou Furtividade 1+' (ambiguidade de agrupamento: Influência 2+ E (Expressão 1+ OU Furtividade 1+) é a leitura provável). Nº exato de sucessos por tamanho de Refúgio não é dado."
+  },
+  {
+   "nome": "Escaldado",
+   "pontos": 2,
+   "requisitos": "Sagacidade 2+",
+   "texto": "Quando o(a) Infectado(a) realiza testes de Percepção para perceber segundas intenções, pode transformar uma {B} em um {A} por teste. Vale lembrar que quem pede esse tipo de teste é o(a) Assimilador(a) e não o(a) jogador(a).",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Frugal",
+   "pontos": 2,
+   "requisitos": "",
+   "texto": "A não ser que possua uma Assimilação que diga o contrário, o(a) Infectado(a) necessita de menos água e alimento que o normal, podendo ficar o dobro do tempo sem os mesmos até sofrer alguma penalidade pela falta. Caso adquira alguma Assimilação que exija o dobro de consumo de recursos, o(a) Infectado(a) passa a necessitar do regular, equilibre essa Característica com outras desvantagens.",
+   "custo_ativacao": null,
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Intimidador",
+   "pontos": 2,
+   "requisitos": "",
+   "texto": "Em todos os testes para intimidar alguém, o(a) Infectado(a) pode gastar um Ponto de Determinação {d} para substituir a quantidade de dados de Expressão pelo valor de um Instinto que deve ser aprovado pelo(a) Assimilador(a) para a ação. Esta característica não muda o tipo de dado rolado, somente a quantidade.",
+   "custo_ativacao": {
+    "d": 1
+   },
+   "pagina_livro": 85,
+   "duvida": ""
+  },
+  {
+   "nome": "Mãos-Leves",
+   "pontos": 2,
+   "requisitos": "Reação 2+ e Furtividade 2+",
+   "texto": "Sempre que o(a) Infectado(a) fizer alguma jogada para roubar ou ocultar objetos à vista das pessoas, pode adicionar uma {B} ao resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 86,
+   "duvida": ""
+  },
+  {
+   "nome": "Memória Afiada",
+   "pontos": 2,
+   "requisitos": "Sagacidade 2+",
+   "texto": "Todos os testes do(a) Infectado(a) que tenham relação com a lembrança de alguma informação garantem a ele um {A} em seus resultados.",
+   "custo_ativacao": null,
+   "pagina_livro": 86,
+   "duvida": ""
+  },
+  {
+   "nome": "Presença Encantadora",
+   "pontos": 2,
+   "requisitos": "Influência 3+",
+   "texto": "O(a) Infectado(a) pode gastar um Ponto de Determinação {d} antes de rolar os dados para anular todas as {C} do resultado do teste em interações sociais.",
+   "custo_ativacao": {
+    "d": 1
+   },
+   "pagina_livro": 86,
+   "duvida": ""
+  },
+  {
+   "nome": "Relíquia",
+   "pontos": 2,
+   "requisitos": "",
+   "texto": "O Artefato inicial do(a) Infectado(a) é um item valioso que ele sempre carrega consigo. Ele não é limitado pelo nível de Escassez arbitrado pelo(a) Assimilador(a) na construção do(a) Infectado(a) e pode ser consertado mesmo quando chega ao nível de qualidade Quebrado, porém guarda vínculo emocional com o(a) Infectado(a) e sua perda causaria perda de um {d}Ponto de Determinação.",
+   "custo_ativacao": null,
+   "pagina_livro": 86,
+   "duvida": ""
+  },
+  {
+   "nome": "Sacrifício Heroico",
+   "pontos": 2,
+   "requisitos": "",
+   "texto": "Ao(à) Infectado(a) é permitido sofrer todo o dano no lugar de um aliado próximo, uma vez por sessão de jogo.",
+   "custo_ativacao": null,
+   "pagina_livro": 86,
+   "duvida": ""
+  },
+  {
+   "nome": "[Sentido] Aguçado",
+   "pontos": 2,
+   "requisitos": "Percepção 2+",
+   "texto": "O(a) jogador(a) deve escolher um dos sentidos - visão, audição, tato, paladar e olfato - e todo teste de Percepção para identificar algo com o sentido escolhido permite adicionar um {A} ao resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 86,
+   "duvida": "O título é impresso com colchetes '[SENTIDO] AGUÇADO' (placeholder: o nome da característica varia conforme o sentido escolhido, p.ex. Visão Aguçada)."
+  },
+  {
+   "nome": "Companheiro Animal",
+   "pontos": 3,
+   "requisitos": "Sobrevivência 1+",
+   "texto": "O(a) Infectado(a) é acompanhado por um animal de pequeno ou médio porte (como um cão, rato ou pássaro) que pode o auxiliá-la quando possível. Quando seu animal o ajuda a realizar uma ação, ele adiciona uma {B} ao resultado do teste.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Construtor",
+   "pontos": 3,
+   "requisitos": "Engenharia 3+",
+   "texto": "O(a) Infectado(a) tem conhecimento para realizar Construções de forma mais eficiente, sem necessidade de testes de Engenharia semanais para obter pontos de obra (pag. 104).",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Contra-Ataque",
+   "pontos": 3,
+   "requisitos": "Reação 2+",
+   "texto": "Após sofrer um ataque em Conflito, o próximo teste do(a) Infectado(a) para Neutralizar aquela Ameaça adiciona um {A} ao resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Corpo Grande",
+   "pontos": 3,
+   "requisitos": "Atletismo 2+",
+   "texto": "Todos os testes de Resolução do(a) Infectado(a) que estejam relacionados com resistência física podem ser realizados com Potência. Não afeta os testes mentais ou emocionais de Resolução.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Determinação Inabalável",
+   "pontos": 3,
+   "requisitos": "Resolução 3+",
+   "texto": "Todos os testes relacionados ao Propósito do(a) Infectado(a) permitem transformar uma {B} em um {A} no resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Esquiva Precisa",
+   "pontos": 3,
+   "requisitos": "Reação 2+",
+   "texto": "O(a) Infectado(a) pode investir um ou mais {A} do resultado de sua Ação para que ataques contra si sofram a mesma quantidade de {P} até seja paga ou que se encerre o Conflito.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": "Ícone '{P}' (triângulo invertido preto com a letra P) NÃO identificado dentre A/B/C — provavelmente um símbolo de Penalidade/Perda de dados do livro; precisa ser confirmado em outra seção (ex.: regras de Conflito). Frase impressa 'até seja paga' (sic)."
+  },
+  {
+   "nome": "Gambiarra",
+   "pontos": 3,
+   "requisitos": "Sagacidade 2+",
+   "texto": "O(a) Infectado(a) pode mudar Características de Artefatos (pag. 97), o que não é possível fazer sem essa Característica.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Inabalável",
+   "pontos": 3,
+   "requisitos": "Resolução 3+",
+   "texto": "Todos os testes do(a) Infectado(a) de resistência mental e emocional que poderiam abalá-la garantem que as {B} em seu resultado possam ser transformadas em {A} uma quantidade de vezes até o seu valor de Resolução por sessão de jogo.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Olhar Minucioso",
+   "pontos": 3,
+   "requisitos": "Percepção 2+",
+   "texto": "Todas as jogadas de Percepção ou Sagacidade para encontrar algo novo que esteja escondido ou oculto pode adicionar um {A} em seus resultados para investigar.",
+   "custo_ativacao": null,
+   "pagina_livro": 87,
+   "duvida": ""
+  },
+  {
+   "nome": "Orientação",
+   "pontos": 3,
+   "requisitos": "Geografia ou Sobrevivência 2+",
+   "texto": "O(a) Infectado(a) dificilmente se perde, portanto todo teste de Geografia ou Sobrevivência para recuperar um rastro ou ter ciência da sua localização permite adicionar uma {B} no seu resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 88,
+   "duvida": "Ícone na imagem é {B} (cervo) = Adaptação, não {A}. Requisito 'Geografia ou Sobrevivência 2+' (2+ presumivelmente vale para ambos)."
+  },
+  {
+   "nome": "Parkour",
+   "pontos": 3,
+   "requisitos": "Reação 2+",
+   "texto": "Sempre que o(a) Infectado(a) realizar testes de escalada, equilíbrio, saltos, corridas curtas, acrobacias ou passar por lugares apertados, permite adicionar uma {B} ao resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 88,
+   "duvida": ""
+  },
+  {
+   "nome": "Primeiros Socorros",
+   "pontos": 3,
+   "requisitos": "Medicina 2+",
+   "texto": "Sempre que o(a) Infectado(a) realizar jogadas que tenham como objetivo auxiliar nos cuidados de ferimentos e doenças, adiciona um {A} em seu resultado.",
+   "custo_ativacao": null,
+   "pagina_livro": 88,
+   "duvida": ""
+  },
+  {
+   "nome": "Racional",
+   "pontos": 3,
+   "requisitos": "Erudição 2+",
+   "texto": "Todos os testes de Resolução do(a) Infectado(a) que estejam relacionados com resistência mental podem ser realizados com Sagacidade. Não afeta os testes físicos de Resolução.",
+   "custo_ativacao": null,
+   "pagina_livro": 88,
+   "duvida": ""
+  },
+  {
+   "nome": "Recuperação Rápida",
+   "pontos": 3,
+   "requisitos": "Resolução 2+",
+   "texto": "Toda vez que o(a) Infectado(a) ativa a Recuperação (pag. 67) sua Saúde aumenta em dois pontos adicionais.",
+   "custo_ativacao": null,
+   "pagina_livro": 88,
+   "duvida": ""
+  },
+  {
+   "nome": "Resiliente",
+   "pontos": 3,
+   "requisitos": "Assimilação 2+",
+   "texto": "Uma vez por Conflito, ao sofrer dano, o(a) Infectado(a) pode gastar Pontos de Assimilação{e} para reduzir o dano sofrido proporcionalmente ao número de Pontos gastos.",
+   "custo_ativacao": null,
+   "pagina_livro": 88,
+   "duvida": "Custo é variável (qualquer número de {e}), por isso activation_cost=null; a proporção da redução de dano não é especificada."
+  },
+  {
+   "nome": "Vaso Ruim",
+   "pontos": 3,
+   "requisitos": "Resolução 2+",
+   "texto": "O(a) Infectado(a) anula uma primeira ativação que levaria à sua morte. Esta característica só poderá ser usada novamente depois que o(a) Infectado(a) cumprir uma Clareza de Propósito (pag. 62).",
+   "custo_ativacao": null,
+   "pagina_livro": 88,
+   "duvida": ""
+  },
+  {
+   "nome": "Herói Local",
+   "pontos": 4,
+   "requisitos": "Influência 3+",
+   "texto": "O(a) Infectado(a) é conhecido por um ato heroico que mudou sua história e contribuiu com a comunidade. Uma vez por arco de história, pode gastar seu uso de Evento Marcante para evitar que o Refúgio sofra perda de um nível de Moral (pag. 103).",
+   "custo_ativacao": null,
+   "pagina_livro": 89,
+   "duvida": ""
+  },
+  {
+   "nome": "MacGyver",
+   "pontos": 4,
+   "requisitos": "Sagacidade 2+ e Manufaturas 2+",
+   "texto": "Uma vez por sessão de jogo, o(a) Infectado(a) pode construir um Artefato com a característica Improvisado (pag. 97) e outra característica de equipamento de categoria 1 à sua escolha, usando apenas uma coleção de componentes materiais tirados de onde menos se espera. Este Artefato perdura até o final da cena.",
+   "custo_ativacao": null,
+   "pagina_livro": 89,
+   "duvida": ""
+  },
+  {
+   "nome": "Suporte",
+   "pontos": 4,
+   "requisitos": "Influência 2+ e Reação 2+",
+   "texto": "Sempre que usar a ação Ajudar Aliado para transferir {A} a outros Infectados, adicione um {A} a mais.",
+   "custo_ativacao": null,
+   "pagina_livro": 89,
+   "duvida": ""
+  },
+  {
+   "nome": "Mira Fatal",
+   "pontos": 5,
+   "requisitos": "Armas 3+ e Percepção ou Reação 3+",
+   "texto": "Em testes de ataque que dependem de pontaria, o(a) Infectado(a) pode gastar 2 Pontos de Determinação {d} para dobrar o número de {A} investidos em Neutralização de Ameaça.",
+   "custo_ativacao": {
+    "d": 2
+   },
+   "pagina_livro": 89,
+   "duvida": "Esta é uma Característica de 5 pontos (coluna 'Características de 5 Pontos' na pág. 89), fora do rótulo 'até 4 pontos' da tarefa, mas incluída por completude. Requisito 'Percepção ou Reação 3+'."
+  },
+  {
+   "nome": "Motivar Aliado",
+   "pontos": 5,
+   "requisitos": "Expressão 3+",
+   "texto": "Sempre que usar a ação Apoiar Aliado, cada {B} anula {C}{C} do mesmo aliado alvo. Esta característica pode ser ativada uma quantidade de vezes igual ao seu total de Influência por sessão de jogo.",
+   "custo_ativacao": null,
+   "pagina_livro": 89,
+   "duvida": "Característica de 5 pontos (pág. 89). Ação chamada aqui de 'Apoiar Aliado' (Suporte usa 'Ajudar Aliado'); nomes mantidos verbatim."
+  }
+ ],
+ "resumo_criacao": "RESUMO DE CRIAÇÃO DE INFECTADOS (pág. 91 impressa; pdf 62)\nÉ seguindo esses nove passos abaixo que o(a) jogador(a) cria seu(sua) Infectado(a):\n1. NOME: O nome do(a) Infectado(a) pode ser a primeira fagulha de vida.\n2. ORIGENS: Escolha Origens que indiquem seu Evento Marcante e sua Ocupação. (pag. 76)\n3. GERAÇÃO: Defina a idade do(a) Infectado(a) e sua vivência antes do Colapso. (pag. 78)\n4. PROPÓSITOS: Escolha dois Propósitos Pessoais e um Coletivo com seus companheiros. (pag. 79)\n5. APTIDÕES: Distribua 9 Pontos em seus Instintos, com no mínimo 1 em cada. Distribua 7 Pontos entre Conhecimentos e Práticas, com no máximo 2 em cada. (pag. 80)\n6. CABO DE GUERRA: O(a) Infectado(a) inicia o jogo por padrão com Determinação 9 e Assimilação 1. O(a) Assimilador(a) pode aumentar a Assimilação e diminuir a Determinação do grupo proporcionalmente se desejar. (pag. 81)\n7. SAÚDE: Preencha cada um dos seis Níveis de Saúde com o total de 1 + Potência + Resolução em Pontos de Saúde por Nível. (pag. 82)\n8. CARACTERÍSTICAS DE INFECTADOS: Invista 7 pontos de experiência em Características de Infectados e use o restante, caso haja, para aumentar Conhecimentos e Práticas. (pag. 83)\n9. EQUIPAMENTOS INICIAIS: Defina seus Equipamentos e Artefatos Iniciais atendendo à limitação apresentada pelo(a) Assimilador. (pag. 90)",
+ "duvidas": [
+  "Ícone '{P}' (triângulo invertido com letra P) em Esquiva Precisa não é A/B/C; significado a confirmar (provável penalidade/perda).",
+  "Passo 8 do Resumo ('use o restante, caso haja, para aumentar Conhecimentos e Práticas') vs. pág. 83 ('7 Pontos de Experiência que podem ser investidos em Características' / alternativa a custo 2x o nível desejado): não fica explícito se os 7 PE podem ser divididos livremente entre Características e Conhecimentos/Práticas nem se 'o restante' refere a PE não gastos; 'invista 7 pontos' sugere que o total é exatamente 7.",
+  "Passo 8 do Resumo diz 'pag. 83'; passo 9 aponta para 'pag. 90'; limitação do Assimilador de Escassez aparece como pag. 94.",
+  "Existem também 2 Características de 5 pontos (Mira Fatal, Motivar Aliado) nas págs. 89, além das de 1–4; incluídas com points=5.",
+  "Estágio Avançado: único item de 1 ponto sem requisito, mas com restrição de criação e aprovação do Assimilador; 'Níveis' de Assimilação/Determinação com ícone circular normalizados como {E}/{D}.",
+  "Nenhuma característica tem custo de ativação fixo além de Intimidador {d}1, Presença Encantadora {d}1 e Mira Fatal {d}2; Punhos de Ferro depende de {d} gasto por outra regra; Resiliente gasta {e} variáveis.",
+  "Texto verbatim preservado com erros do original ('até seja paga', 'o auxiliá-la', 'equilibre essa Característica', 'pelo(a) Assimilador.' no passo 9)."
+ ]
+}
